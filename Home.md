@@ -7,5 +7,6 @@ Here are the details of the process.
 
 | Information Text | Description |
 --- | ---|
-| Information Text text| Description text |
-
+| Concept| Description text  |
+| Task| Description text |
+| Reference| Description text |
